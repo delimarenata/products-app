@@ -1,0 +1,13 @@
+.table {
+  margin-top: 1rem;
+  overflow-x: auto; // small screens scroll the table, not the page
+  background: var(--surface);
+
+  &__grid { width: 100%; border-collapse: collapse; white-space: nowrap; text-align: left; }
+  &__grid th, &__grid td { padding: 1rem; }
+  &__head { background: var(--brand); color: var(--surface); }
+  &__row:hover { background: var(--background); }
+  &__cell--low { color: var(--warning); }
+  &__quantity { width: 4.5rem; }
+  button { margin-left: 0.25rem; }
+}

@@ -1,0 +1,17 @@
+<form class="form" [formGroup]="form" (ngSubmit)="submit()">
+  <h2>{{ product() ? 'Edit product' : 'New product' }}</h2>
+  <label class="form__field">Name <input formControlName="name" /></label>
+  <label class="form__field">Category <input formControlName="category" /></label>
+  <label class="form__field">Description <textarea formControlName="description"></textarea></label>
+  <label class="form__field">Price (EUR) <input type="number" step="0.01" formControlName="price" /></label>
+  @if (!product()) {
+    <label class="form__field">Initial stock <input type="number" formControlName="stock" /></label>
+  }
+  @if (form.touched && form.invalid) {
+    <p class="form__error" role="alert">Fill in name and category, a price above 0 and a whole stock of 0 or more.</p>
+  }
+  <div class="form__actions">
+    <button type="submit">Save product</button>
+    <button type="button" (click)="cancelled.emit()">Cancel</button>
+  </div>
+</form>

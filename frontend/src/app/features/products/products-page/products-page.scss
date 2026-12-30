@@ -1,0 +1,15 @@
+.page {
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: 1rem;
+
+  &__header { display: flex; justify-content: space-between; align-items: center; }
+  &__filter { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+  &__error { color: var(--warning); margin-top: 0.75rem; }
+  &__grid { display: grid; gap: 1rem; margin-top: 1rem; }
+}
+
+// Mobile first: one column by default.
+@media (min-width: 40rem) {
+  .page__grid { grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); }
+}

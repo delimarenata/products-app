@@ -1,0 +1,21 @@
+:root {
+  --brand: #14469b;
+  --warning: #a83a00;
+  --surface: #ffffff;
+  --background: #eef1f6;
+  --text: #17202e;
+  --muted: #566175;
+}
+
+* { box-sizing: border-box; margin: 0; }
+
+body {
+  background: var(--background);
+  color: var(--text);
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+input, textarea, button { font: inherit; padding: 0.5rem 0.75rem; border: 1px solid var(--muted); border-radius: 4px; }
+button { background: var(--surface); border-color: var(--brand); color: var(--brand); cursor: pointer; }
+button[type='submit'] { background: var(--brand); color: var(--surface); }
